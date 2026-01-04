@@ -1,0 +1,138 @@
+Container for the entire dealer body .container {
+  display: block;
+}
+.dealer-body {
+  display: flex;
+  height: 100vh; /* Full viewport height */
+  width: 100%; /* Full width */
+  flex-direction: row;
+  /* background-color: rgb(58, 130, 96); Background color */
+  /* background-image: url("../assets/img.jpg"); */
+
+  color: aliceblue;
+  margin-top: 90px;
+}
+.backgroundHome-image {
+  /* Responsive */
+  min-width: 100%;
+  /* Full width */
+  /* Maximum height of viewport */
+  /* Cover the entire container */
+  /* background-size: cover; */
+  /* object-fit: cover; */
+  height: 100%; /* Maintain aspect ratio */
+  margin: 0;
+  padding: 0;
+  filter: blur(0px);
+  -webkit-filter: blur(10px);
+  /* margin: 10px; 
+  padding: 20px;  */
+  flex: 1; /* Take up remaining space */
+  overflow-y: auto;
+
+  position: absolute;
+  z-index: -1;
+}
+
+/* Dashboard section styles */
+.dealer-dashboard {
+  /* background-color: aliceblue; */
+  margin: 10px; /* Margin around dashboard */
+  border-radius: 10px; /* Rounded corners */
+  flex: 1; /* Take up remaining space */
+  display: flex;
+  flex-direction: column;
+
+  /* Stack dashboard items vertically */
+}
+
+/* Profile image styles */
+.dealer-profile img {
+  margin-top: 20px; /* Adjust margin for image */
+  height: 15vh; /* Fixed height for image */
+  border-radius: 50%; /* Make image circular */
+}
+
+/* Purchase section styles */
+.dealer-purchase {
+  /* box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px; */
+  /* border-radius: 15px; Rounded corners */
+  /* background-color: azure; */
+  /* margin: 20px;
+  padding: 20px; */
+  flex: 1;
+
+  /* overflow-y: auto; Allow scrolling if content overflows */
+  background-color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 50px;
+}
+
+/* Paragraph styles */
+p {
+  color: black; /* Text color */
+}
+
+/* Search bar styles */
+.search-bar {
+  width: 80%; /* Width of the search bar */
+  height: 40px; /* Height of the search bar */
+  margin: 20px auto; /* Centered horizontally with margin */
+  border: 2px solid black; /* Border style */
+  border-radius: 20px; /* Rounded corners */
+  border-color: aliceblue; /* Border color */
+  padding: 0 10px; /* Padding inside search bar */
+}
+
+/* Span styles */
+span {
+  color: aliceblue; /* Text color */
+  font-size: larger; /* Font size */
+  margin-top: 20px; /* Margin top */
+}
+.title {
+  margin-top: 20px;
+  font-family: "Arial", sans-serif; /* Simple, clean sans-serif font */
+  font-size: 2rem; /* Slightly larger font size */
+  font-weight: 600; /* Semi-bold font weight */
+  color: #333; /* Dark gray text color for readability */
+  text-align: center; /* Center-align the text */
+  margin-bottom: 15px; /* Space below the title */
+  letter-spacing: 1px; /* Subtle spacing between letters */
+  text-transform: capitalize; /* Capitalize the first letter of each word */
+  padding: 5px 0; /* Padding for top and bottom */
+  text-shadow: 3px 3px 8px rgba(0, 0, 0, 0.2), 6px 6px 20px rgba(0, 0, 0, 0.15); /* Deep shadow effect */
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+  .dealer-body {
+    flex-direction: column; /* Stack items vertically on smaller screens */
+  }
+
+  .dealer-profile {
+    flex: 0 0 100%; /* Full width for profile on small screens */
+    margin-bottom: 20px; /* Margin below profile */
+  }
+
+  .dealer-dashboard {
+    flex: 1; /* Take up remaining space */
+  }
+
+  .dealer-purchase {
+    background-color: rgba(
+      255,
+      255,
+      255,
+      0.7
+    ); /* Light transparent background */
+    border-radius: 15px; /* Rounded corners */
+    margin: 20px; /* Margin around purchase section */
+    padding: 20px; /* Padding inside purchase section */
+
+    margin: 10px; /* Adjust margin for smaller screens */
+  }
+
+  .search-bar {
+    width: 90%; /* Full width on smaller screens */
+  }
+}

@@ -1,0 +1,140 @@
+/* Modal Overlay .modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  opacity: 0;
+  animation: fadeIn 0.4s forwards;
+}
+
+.modal {
+  background: linear-gradient(145deg, #6e7e92, #2f3a46);
+  color: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  width: 350px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  transform: translateY(20px);
+  animation: slideUp 0.4s ease-out forwards;
+}
+
+/* Modal Title */
+/* .modal-title {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+} */
+
+/* Close Button */
+/* .close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  color: #fff;
+  font-size: 20px;
+  border: none;
+  cursor: pointer;
+  transition: color 0.2s;
+} */
+
+/* .close-btn:hover {
+  color: #ff6f61;
+} */
+
+/* Form Inputs and Buttons */
+/* form input,
+form select,
+form button {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  transition: all 0.3s ease;
+} */
+
+/* form input:focus,
+form select:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+form button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+form button:hover {
+  background-color: #0056b3;
+} */
+
+/* Register Link */
+/* .register-link {
+  text-align: center;
+  font-size: 14px;
+}
+
+.register-link button {
+  background: none;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  text-decoration: underline;
+}
+
+.register-link button:hover {
+  color: #ff6f61;
+} */
+
+/* Animations */
+/* @keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+} */
+
+/* Button Style */
+/* .login-btn,
+.signup-btn {
+  background-color: #28a745;
+}
+
+.login-btn:hover,
+.signup-btn:hover {
+  background-color: #218838;
+} */
+
+/* Responsive Design */
+/* @media (max-width: 480px) {
+  .modal {
+    width: 90%;
+  }
+}  */

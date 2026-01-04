@@ -1,0 +1,157 @@
+/* Modal Overlay */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Modal Container */
+.modal-container {
+  position: relative;
+  /* Ensures child elements are positioned correctly */
+  width: 90%;
+  max-width: 400px;
+  background: #1e1e2f;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  color: #fff;
+  animation: slideIn 0.4s ease;
+}
+
+/* Close Button */
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1.5rem;
+  cursor: pointer;
+  z-index: 2000;
+  /* Ensure the close button is above other elements */
+  pointer-events: auto;
+  /* Allow click events */
+}
+
+/* Modal Header */
+/* Modal Header */
+.modal-header {
+  margin-bottom: 1rem;
+}
+
+.modal-header h2 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+.modal-header p {
+  font-size: 1rem; /* Adjust font size for better visibility */
+  color: #ccc; /* Set a lighter color for the text */
+  line-height: 1.5; /* Increase line height for better readability */
+  margin: 0; /* Remove default margin */
+  word-wrap: break-word; /* Allow text to break properly on long words */
+}
+
+/* Input Group */
+.input-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #2b2b3d;
+  padding: 0.8rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+.input-icon {
+  color: #a0a0b0;
+  font-size: 1.2rem;
+}
+
+.modal-input {
+  flex: 1;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+}
+
+/* Role Selection Dropdown */
+.role-select {
+  background: #2b2b3d;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 0.8rem;
+  font-size: 1rem;
+  outline: none;
+  cursor: pointer;
+}
+
+/* Submit Button */
+.submit-btn {
+  padding: 0.8rem;
+  background: #4caf50;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.submit-btn:hover {
+  background-color: #45a049;
+  transform: translateY(-2px);
+}
+
+/* Toggle Section */
+.toggle-section p {
+  margin-top: 1rem;
+  color: #bbb;
+}
+
+.toggle-btn {
+  background: none;
+  border: none;
+  color: #4caf50;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(-20px);
+  }
+
+  to {
+    transform: translateY(0);
+  }
+}

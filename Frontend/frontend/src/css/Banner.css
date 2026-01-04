@@ -1,0 +1,70 @@
+/* Banner Styles */
+.banner {
+  position: relative;
+  height: 500px;
+  background-size: cover;
+  background-position: center;
+  transition: background-image 1s ease-in-out;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.banner-text {
+  text-align: center;
+  text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Main Text Animation */
+.main-text {
+  font-size: 2.5em;
+  font-weight: bold;
+  animation: slideUpFadeIn 1s ease-in-out;
+}
+
+/* Sub Text Animation */
+.sub-text {
+  font-size: 1.2em;
+  color: #ccc;
+  margin-top: 0.5em;
+  animation: fadeIn 1.2s ease-in-out;
+  animation-delay: 0.2s;
+}
+
+/* Slide Up and Fade In Animation */
+@keyframes slideUpFadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Fade In Animation */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .banner {
+    height: 300px;
+  }
+
+  .main-text {
+    font-size: 1.8em;
+  }
+
+  .sub-text {
+    font-size: 1em;
+  }
+}

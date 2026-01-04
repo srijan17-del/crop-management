@@ -1,0 +1,74 @@
+.wrapper {
+    position: fixed; /* Fixed position to cover the entire viewport */
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+    display: flex; /* Use flexbox to center the popup */
+    justify-content: center; /* Center horizontally */
+    align-items: center; /* Center vertically */
+    z-index: 1000; /* Ensure it appears above other content */
+    color: black;
+
+.container {
+    max-width: 600px; /* Set a maximum width for the container */
+    width: 100%; /* Allow the container to take full width up to max-width */
+    background: #fff; /* White background for the container */
+    padding: 20px; /* Padding inside the container */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    display: flex; /* Use flexbox for inner content */
+    flex-direction: column; /* Stack children vertically */
+    align-items: stretch; /* Stretch children to fill the container */
+}
+ 
+h1 {
+    text-align: center; /* Center the heading text */
+    color: #333; /* Dark color for the heading */
+}
+ 
+table {
+    width: 100%; /* Full width for the table */
+    margin: 20px 0; /* Margin for spacing */
+}
+ 
+td {
+    padding: 10px; /* Padding for table cells */
+    text-align: left; /* Align text to the left */
+}
+ 
+input[type="text"],
+input[type="number"] {
+    width: calc(100% - 20px); /* Full width minus padding */
+    padding: 10px; /* Padding for input fields */
+    border: 1px solid #ccc; /* Light border */
+    border-radius: 4px; /* Rounded corners */
+    transition: border-color 0.3s; /* Smooth transition for border color */
+}
+ 
+input[type="text"]:focus,
+input[type="number"]:focus {
+    border-color: #339900; /* Change border color on focus */
+    outline: none; /* Remove default outline */
+}
+ 
+.btn {
+    background-color: #339900; /* Button background color */
+    color: white; /* Button text color */
+    border: none; /* Remove default border */
+    padding: 10px 20px; /* Padding for button */
+    border-radius: 4px; /* Rounded corners for button */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s; /* Smooth transition for background color */
+}
+ 
+.btn:hover {
+    background-color: #2a7d00; /* Darker green on hover */
+}
+ 
+.footer {
+    text-align: center; /* Center footer text */
+    margin-top: 20px; /* Margin for spacing */
+}
+}

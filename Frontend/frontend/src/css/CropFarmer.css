@@ -1,0 +1,125 @@
+.crop-detailsFarmer {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Optional: centers the items horizontally */
+  justify-content: center; /* Optional: centers the items vertically */
+  justify-content: space-between;
+  box-shadow: rgba(0, 0, 0, 0.15) 0px 5px 15px 0px;
+  margin-left: 5px;
+  border-radius: 8px;
+  color: #000;
+  margin: 20px;
+
+  padding: 10px; /* Add some padding */
+  border-radius: 8px;
+  width: 40%;
+  height: 200px;
+  gap: 10px;
+}
+h2,
+h4,
+h3 {
+  margin: 20px;
+
+  padding-right: 8px;
+}
+
+.containerFarmer .item {
+  margin: 10px 0; /* Adds some space between the items */
+}
+.crop-detailsFamer {
+  display: grid; /* Use grid layout */
+  grid-template-columns: 1fr 1fr; /* Two columns: one for info, one for actions */
+  gap: 20px; /* Space between grid items */
+  border: 1px solid #ccc; /* Optional: Add a border for visibility */
+  padding: 10px; /* Add some padding */
+  margin: 10px 0; /* Space between cards */
+  border-radius: 5px; /* Rounded corners */
+}
+
+.crop-infoFarmer {
+  display: flex; /* Use flexbox for info alignment */
+  flex-direction: column; /* Stack items vertically */
+  align-items: flex-start;
+  gap: 10px; /* Space between items */
+}
+
+.crop-actionsFarmer {
+  display: flex; /* Use flexbox for actions */
+  flex-direction: row; /* Stack buttons vertically */
+  justify-content: center; /* Center buttons vertically */
+  gap: 30px; /* Space between buttons */
+}
+
+/* CSS */
+.button-33 {
+  background-color: #c2fbd7;
+  border-radius: 100px;
+  box-shadow: rgba(44, 187, 99, 0.2) 0 -25px 18px -14px inset,
+    rgba(44, 187, 99, 0.15) 0 1px 2px, rgba(44, 187, 99, 0.15) 0 2px 4px,
+    rgba(44, 187, 99, 0.15) 0 4px 8px, rgba(44, 187, 99, 0.15) 0 8px 16px,
+    rgba(44, 187, 99, 0.15) 0 16px 32px;
+  color: green;
+  cursor: pointer;
+  display: inline-block;
+  font-family: CerebriSans-Regular, -apple-system, system-ui, Roboto, sans-serif;
+  padding: 7px 20px;
+  text-align: center;
+  text-decoration: none;
+  transition: all 250ms;
+  border: 0;
+  font-size: 16px;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+.button-33:hover {
+  background-color: #f39c12;
+  transform: translateY(-3px);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.crop-detailsFarmer h2,
+.crop-detailsFarmer h3,
+.crop-detailsFarmer h4 {
+  margin: 0 5px; /* Adjust margins */
+  padding: 0 10px; /* Add padding for better spacing */
+}
+
+.crop-detailsFarmer h2 {
+  font-weight: 300;
+}
+
+.crop-detailsFarmer h4 {
+  font-weight: 300;
+  /* Remove the right border from the quantity display */
+}
+
+.crop-detailsFarmer h4.quantityClass {
+  border-right: none; /* Ensure no border on quantity display */
+  margin: 0 10px; /* Adjust margin to control spacing */
+}
+
+/* Adjust button margins to bring them closer to quantity */
+.modButton {
+  margin: 0px -20px;
+}
+
+.crop-detailsFarmer h4:last-child {
+  border-right: none; /* Remove border from the last item */
+}
+
+.containerFarmer {
+  display: flex;
+  flex-direction: column; /* Stack items vertically */
+  align-items: center; /* Center items horizontally */
+}
+
+/* Other existing styles remain unchanged */
+.add-crop-button-container {
+  display: flex;
+  justify-content: center; /* Center horizontally */
+  margin-top: 20px;
+  margin-bottom: 30px;
+}

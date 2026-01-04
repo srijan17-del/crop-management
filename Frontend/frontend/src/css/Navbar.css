@@ -1,0 +1,176 @@
+/* Base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #fafafa;
+  margin-top: 60px; /* To prevent navbar overlap with content */
+}
+
+/* Navbar container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 2rem;
+  background: linear-gradient(135deg, #4CAF50, #388E3C); /* Gradient background */
+  color: white;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+  border-bottom: 2px solid #f39c12; /* Subtle border to make the navbar pop */
+}
+
+/* Navbar Logo */
+.navbar-logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.navbar-logo span {
+  font-size: 1.4rem;
+  font-weight: normal;
+}
+
+.navbar-logo svg {
+  width: 25px;
+  height: 25px;
+}
+
+/* Navbar Links */
+.navbar-links {
+  display: flex;
+  gap: 1.2rem;  /* Reduced gap between links */
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+
+.navbar-links a,
+.navbar-links button {
+  color: white;
+  font-size: 1rem;
+  text-decoration: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  padding: 8px 16px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+/* Navbar link hover effects */
+.navbar-links a:hover,
+.navbar-links button:hover {
+  background-color: #f39c12;
+  transform: translateY(-3px);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Custom button colors for Login and Signup */
+.navbar-links .btn-login {
+  background-color: #1E88E5;  /* Blue color for login */
+}
+
+.navbar-links .btn-login:hover {
+  background-color: #1565C0;  /* Darker blue on hover */
+}
+
+.navbar-links .btn-signup {
+  background-color: #FF5722;  /* Orange color for signup */
+}
+
+.navbar-links .btn-signup:hover {
+  background-color: #E64A19;  /* Darker orange on hover */
+}
+
+/* Mobile Menu (Hamburger) */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: space-around;
+  width: 30px;
+  height: 25px;
+  cursor: pointer;
+}
+
+.hamburger .bar {
+  width: 100%;
+  height: 4px;
+  background-color: white;
+  border-radius: 10px;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+/* Mobile Navbar styles */
+@media (max-width: 768px) {
+  /* Hide the navbar links by default on small screens */
+  .navbar-links {
+    display: none;
+    flex-direction: column;
+    gap: 1.5rem;
+    width: 100%;
+    background-color: #4CAF50;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    padding: 1.5rem 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    transform: translateY(-100%);
+  }
+
+  /* Show navbar links when the menu is active */
+  .navbar-links.active {
+    display: flex;
+    transform: translateY(0);
+  }
+
+  /* Hamburger icon to display when on mobile view */
+  .hamburger {
+    display: flex;
+  }
+
+  /* Transform the bars to a cross when the menu is open */
+  .hamburger.active .bar:nth-child(1) {
+    transform: rotate(45deg);
+    top: 9px;
+  }
+  .hamburger.active .bar:nth-child(2) {
+    opacity: 0;
+  }
+  .hamburger.active .bar:nth-child(3) {
+    transform: rotate(-45deg);
+    bottom: 9px;
+  }
+}
+
+/* Add overlay when menu is open (optional for focus) */
+@media (max-width: 768px) {
+  .navbar-links.active ~ .overlay {
+    display: block;
+  }
+
+  .overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+    transition: all 0.3s ease-in-out;
+  }
+}

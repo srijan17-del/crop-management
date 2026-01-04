@@ -1,0 +1,162 @@
+/* General Styles */
+body {
+  margin: 0;
+  /* Use a more common font for better compatibility */
+  background-color: #f7f7f7; /* Light background color */
+}
+
+.detailsInput {
+  padding: 7px;
+  margin: 3px;
+}
+.detailsInput {
+  /* margin-left: 50px; */
+  font-size: small;
+  font-weight: 550px;
+}
+
+.profileContainer {
+  margin: 10px;
+  padding: 10px;
+  background-color: rgba(255, 255, 255, 0.8);
+  width: 97%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  justify-items: center;
+  margin: 10px 50px 30px;
+}
+
+/* Update Profile Section */
+.update-profile {
+  /* display: flex; */
+  color: black;
+  margin: 20px auto; /* Center the section */
+  padding: 20px;
+  max-width: 800px; /* Maximum width for larger screens */
+  background-color: white; /* White background for better contrast */
+  border-radius: 8px; /* Rounded corners */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+  /* width: 80%; */
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgba(255, 255, 255, 0.3);
+  justify-items: center;
+}
+.inputGroupContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-items: center;
+  align-items: center;
+  margin-bottom: 20px;
+  margin-right: 50px;
+}
+.inputGroup {
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  width: 50%;
+}
+.update-profile h3 {
+  border-right: none;
+}
+.delete-profile {
+  display: flex;
+  color: black;
+  margin: 20px auto; /* Center the section */
+  padding: 20px;
+  max-width: 800px; /* Maximum width for larger screens */
+  background-color: white; /* White background for better contrast */
+  border-radius: 8px; /* Rounded corners */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Styles for the confirmation popup overlay */
+.confirm-popup {
+  position: fixed; /* Fixed position to cover the entire viewport */
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+  display: flex; /* Use flexbox to center the popup */
+  justify-content: center; /* Center horizontally */
+  align-items: center; /* Center vertically */
+  z-index: 1000; /* Ensure it appears above other content */
+  color: black;
+}
+
+/* Styles for the popup content */
+.popup-content {
+  background-color: white; /* White background for the popup */
+  border-radius: 8px; /* Rounded corners */
+  padding: 20px; /* Padding inside the popup */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Shadow for depth */
+  text-align: center; /* Center text */
+  width: 90%; /* Responsive width */
+  max-width: 400px; /* Maximum width for larger screens */
+}
+
+/* Styles for buttons inside the popup */
+.popup-content button {
+  margin: 10px; /* Space between buttons */
+  padding: 10px 20px; /* Padding for buttons */
+  border: none; /* Remove default border */
+  border-radius: 5px; /* Rounded corners for buttons */
+  cursor: pointer; /* Pointer cursor on hover */
+  transition: background-color 0.3s; /* Smooth transition for background color */
+  font-size: 16px; /* Font size for buttons */
+}
+.setting-button {
+  padding: 10px 15px; /* Adjust the padding */
+  border: none; /* Remove border */
+  border-radius: 5px; /* Rounded corners */
+  background-color: #28a745; /* Initial background color (green) */
+  color: white; /* Text color */
+  cursor: pointer; /* Pointer cursor on hover */
+  transition: background-color 0.3s ease, box-shadow 0.3s ease; /* Smooth transitions */
+}
+
+.setting-button:hover {
+  background-color: #218838; /* Darker shade on hover */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Shadow effect on hover */
+}
+
+/* Button styles for "Yes" and "No" */
+.popup-content button:first-child {
+  background-color: #28a745; /* Green background for "Yes" */
+  color: white; /* White text */
+}
+
+.popup-content button:first-child:hover {
+  background-color: #218838; /* Darker green on hover */
+}
+
+.popup-content button:last-child {
+  background-color: #dc3545; /* Red background for "No" */
+  color: white; /* White text */
+}
+
+.popup-content button:last-child:hover {
+  background-color: #c82333; /* Darker red on hover */
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+  .update-profile {
+    margin: 10px; /* Reduce margin on smaller screens */
+    padding: 15px; /* Reduce padding on smaller screens */
+  }
+
+  .popup-content {
+    width: 90%; /* Full width on smaller screens */
+    padding: 15px; /* Reduce padding for the popup */
+  }
+
+  .popup-content button {
+    width: 100%; /* Full width buttons on smaller screens */
+  }
+}

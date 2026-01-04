@@ -1,0 +1,65 @@
+.crop-details {
+  display: flex;
+  flex-direction: row;
+  align-items: center; /* Optional: centers the items horizontally */
+  justify-content: center; /* Optional: centers the items vertically */
+  box-shadow: rgba(0, 0, 0, 0.15) 0px 5px 15px 0px;
+  margin-left: 5px;
+  border-radius: 8px;
+  color: #000;
+  margin: 20px;
+}
+h2,
+h4,
+h3 {
+  margin: 20px;
+  border-right: 2px solid rgba(135, 132, 144, 0.333);
+  padding-right: 8px;
+}
+
+.container .item {
+  margin: 10px 0; /* Adds some space between the items */
+}
+.crop-details {
+  display: grid; /* Use grid layout */
+  grid-template-columns: 1fr 1fr; /* Two columns: one for info, one for actions */
+  gap: 20px; /* Space between grid items */
+  border: 1px solid #ccc; /* Optional: Add a border for visibility */
+  padding: 10px; /* Add some padding */
+  margin: 10px 0; /* Space between cards */
+  border-radius: 5px; /* Rounded corners */
+}
+
+.crop-info {
+  display: flex; /* Use flexbox for info alignment */
+  flex-direction: row; /* Stack items vertically */
+  align-items: center;
+  gap: 100px;
+}
+
+.crop-actions {
+  display: flex; /* Use flexbox for actions */
+  flex-direction: row; /* Stack buttons vertically */
+  justify-content: center; /* Center buttons vertically */
+  gap: 30px; /* Space between buttons */
+}
+
+/* CSS */
+.button-33 {
+  color: white;
+  font-size: 1rem;
+  text-decoration: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  padding: 8px 16px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.button-33:hover {
+  background-color: #f39c12;
+  transform: translateY(-3px);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}

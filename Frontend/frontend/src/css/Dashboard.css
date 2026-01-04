@@ -1,0 +1,112 @@
+/* App.css */
+.dashboard {
+  text-align: center;
+  /* height: 100%; */
+  object-fit: cover;
+  margin: 0;
+  padding: 0;
+}
+
+.image-container {
+  position: relative; /* Position relative to contain the overlay text */
+  display: inline-block; /* Ensure the container wraps around the image */
+  max-width: 100%;
+}
+
+.dashboard-image {
+  max-width: 100%; /* Responsive */
+  /* min-width: 100%; */
+  width: 100%; /* Full width */
+  /* Maximum height of viewport */
+  object-fit: cover; /* Cover the entire container */
+  background-size: cover;
+  height: 100%; /* Maintain aspect ratio */
+  margin: 0;
+  padding: 0;
+  filter: blur(1px);
+  -webkit-filter: blur(1px);
+}
+
+.overlay-text {
+  position: absolute; /* Position the text absolutely within the container */
+  top: 50%; /* Center vertically */
+  left: 50%; /* Center horizontally */
+  transform: translate(-50%, -50%); /* Adjust to truly center */
+  color: white; /* Text color */
+  font-size: 50px; /* Font size */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6); /* Optional: add shadow for better visibility */
+  text-align: center; /* Center text */
+}
+
+.login-button:hover {
+  background-color: #0056b3;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.login-button {
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  width: 150px;
+  color: rgb(234, 224, 224);
+  background-color: Transparent;
+
+  border: 5px solid rgb(247, 243, 243);
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.modal-overlay {
+  background: rgba(0, 0, 0, 0.7);
+  position: fixed; /* Use fixed positioning for the overlay */
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex; /* Center the modal */
+  justify-content: center;
+  align-items: center;
+}
+
+.modal {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 300px;
+  text-align: center;
+  z-index: 2; /* Ensure modal is above the overlay */
+}
+
+.modal input {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 80%;
+}
+
+.modal button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.radio-group {
+  display: flex; /* Use flexbox to align items in a row */
+  justify-content: center; /* Center the items */
+  margin: 10px 0; /* Add some margin for spacing */
+}
+
+.radio-group label {
+  margin: 0 10px; /* Add space between the labels */
+}
+.close-button {
+  position: absolute; /* Allows positioning relative to the container */
+  display: flex;
+}
